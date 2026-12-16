@@ -42,7 +42,7 @@
                 <TextBlock Name="CyclesTextBlock" Text="Cykle: 0" FontSize="16" />
             </StackPanel>
         </StackPanel>
-
+        <ListBox Name="HistoryList" Grid.Row="2" />
         <Grid Grid.Row="3" ColumnDefinitions="*,*" ColumnSpacing="12">
             <Button Name="StartPauseButton"
                     Content="Start"
